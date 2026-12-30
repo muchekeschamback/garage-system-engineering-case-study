@@ -8,6 +8,38 @@ A full-stack garage management platform designed to digitise and coordinate auto
 
 The project demonstrates practical software engineering, secure application development, relational database architecture and the implementation of complex business workflows.
 
+## Project Showcase
+
+![Garage Management System Dashboard](screenshots/manager1440.png)
+
+A full-stack garage management platform designed to support structured operational workflows, secure access, transactional integrity and institutional accountability.
+
+## Explore the Project
+
+| Documentation | Description |
+|---|---|
+| [System Architecture](ARCHITECTURE.md) | Application architecture, database design and engineering decisions |
+| [Security Engineering](SECURITY.md) | Authentication, authorization, data protection and security controls |
+| [Testing and Verification](TESTING.md) | Automated testing, engineering evidence and controlled development practices |
+| [Application Interface Showcase](INTERFACES.md) | Desktop and mobile interfaces demonstrating operational workflows |
+
+## Engineering Highlights
+
+- Full-stack application development using React, TypeScript and NestJS.
+- Relational database architecture using PostgreSQL and Prisma.
+- Role-based access control and secure session management.
+- Multi-stage business workflow automation.
+- Transactional consistency and historical record preservation.
+- Automated testing and controlled database migrations.
+- Responsive desktop and mobile interfaces.
+- Structured requirements analysis and implementation governance.
+
+## Project Availability
+
+This repository is a public engineering case study of a privately maintained institutional software project.
+
+Selected architecture documentation, engineering evidence and application interfaces are provided for professional evaluation. The underlying source code and operational data remain private.
+
 ## Technology Stack
 
 | Layer | Technologies |
